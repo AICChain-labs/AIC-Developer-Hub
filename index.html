@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Primary Meta Tags -->
+  <title>AIC Developer Hub | Build on Abu Dhabi Infrastructure Chain</title>
+  <meta name="title" content="AIC Developer Hub | Build on Abu Dhabi Infrastructure Chain" />
+  <meta name="description"
+    content="Everything you need to build, test, and deploy on the AIC Chain ecosystem. Explore technical documentation, use the testnet faucet, and configure your network." />
+  <meta name="keywords"
+    content="AIC Developer Hub, AIC, Abu Dhabi Infrastructure Chain, RWA, AI Compute, Layer 1, Blockchain, Web3, Smart Contracts, Faucet, RPC, Testnet" />
+  <meta name="author" content="AIC Foundation" />
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://aicchain.io/" />
+  <meta property="og:title" content="AIC Developer Hub | Build on Abu Dhabi Infrastructure Chain" />
+  <meta property="og:description"
+    content="Everything you need to build, test, and deploy on the AIC Chain ecosystem. Explore technical documentation, use the testnet faucet, and configure your network." />
+  <meta property="og:image" content="https://aic-assets.aicchain.io/Logo_Black.png" />
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image" />
+  <meta property="twitter:url" content="https://aicchain.io/" />
+  <meta property="twitter:title" content="AIC Developer Hub | Build on Abu Dhabi Infrastructure Chain" />
+  <meta property="twitter:description"
+    content="Everything you need to build, test, and deploy on the AIC Chain ecosystem. Explore technical documentation, use the testnet faucet, and configure your network." />
+  <meta property="twitter:image" content="https://aic-assets.aicchain.io/Logo_Black.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="https://aic-assets.aicchain.io/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="https://aic-assets.aicchain.io/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="https://aic-assets.aicchain.io/favicon-16x16.png">
+  <link rel="icon" type="image/x-icon" href="https://aic-assets.aicchain.io/favicon.ico">
+  <link rel="icon" type="image/png" sizes="192x192" href="https://aic-assets.aicchain.io/android-chrome-192x192.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://aic-assets.aicchain.io/android-chrome-512x512.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&family=Tajawal:wght@300;400;500;700&display=swap"
+    rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'ui-sans-serif', 'system-ui'],
+            zh: ['"Noto Sans SC"', 'Inter', 'ui-sans-serif'],
+            ar: ['Tajawal', 'ui-sans-serif'],
+          },
+          colors: {
+            aic: {
+              black: '#000000',
+              dark: '#050505',
+              card: '#0F0F10',
+              gold: '#D4AF37',
+              goldLight: '#F3E5AB',
+              accent: '#3b82f6',
+            }
+          },
+          animation: {
+            'fade-in': 'fadeIn 0.8s ease-out forwards',
+            'slide-up': 'slideUp 0.8s ease-out forwards',
+            'float': 'float 6s ease-in-out infinite',
+            'shimmer': 'shimmer 2.5s infinite',
+            'text-shine': 'textShine 5s linear infinite',
+            'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+            'scroll-up': 'scrollUp 40s linear infinite',
+            'scroll-down': 'scrollDown 40s linear infinite',
+          },
+          keyframes: {
+            fadeIn: {
+              '0%': { opacity: '0' },
+              '100%': { opacity: '1' },
+            },
+            slideUp: {
+              '0%': { transform: 'translateY(30px)', opacity: '0' },
+              '100%': { transform: 'translateY(0)', opacity: '1' },
+            },
+            float: {
+              '0%, 100%': { transform: 'translateY(0)' },
+              '50%': { transform: 'translateY(-20px)' },
+            },
+            shimmer: {
+              '0%': { transform: 'translateX(-100%)' },
+              '100%': { transform: 'translateX(100%)' },
+            },
+            textShine: {
+              '0%': { backgroundPosition: '0% 50%' },
+              '100%': { backgroundPosition: '200% 50%' },
+            },
+            scrollUp: {
+              '0%': { transform: 'translateY(0)' },
+              '100%': { transform: 'translateY(-50%)' },
+            },
+            scrollDown: {
+              '0%': { transform: 'translateY(-50%)' },
+              '100%': { transform: 'translateY(0)' },
+            }
+          }
+        },
+      },
+    }
+  </script>
+  <style>
+    body {
+      /* Default to dark mode colors if JS hasn't loaded, handled by tailwind classes mainly */
+      overflow-x: hidden;
+    }
+
+    /* Custom scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: transparent;
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: #555;
+      border-radius: 4px;
+    }
+
+    ::-webkit-scrollbar-thumb:hover {
+      background: #777;
+    }
+
+    /* Glass Card - Light Mode Default */
+    .glass-card {
+      background: rgba(255, 255, 255, 0.75);
+      backdrop-filter: blur(20px) saturate(180%);
+      -webkit-backdrop-filter: blur(20px) saturate(180%);
+      border: 1px solid rgba(0, 0, 0, 0.05);
+      box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.05);
+    }
+
+    /* Glass Card - Dark Mode */
+    .dark .glass-card {
+      background: rgba(20, 20, 22, 0.6);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+    }
+
+    .text-gradient-gold {
+      background: linear-gradient(135deg, #111 0%, #D4AF37 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .dark .text-gradient-gold {
+      background: linear-gradient(135deg, #FFF 0%, #D4AF37 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .text-gradient-gold-shine {
+      background: linear-gradient(to right, #B8860B 0%, #D4AF37 50%, #B8860B 100%);
+      background-size: 200% auto;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: textShine 5s linear infinite;
+    }
+
+    .dark .text-gradient-gold-shine {
+      background: linear-gradient(to right, #D4AF37 0%, #FFF8DC 50%, #D4AF37 100%);
+      background-size: 200% auto;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .bg-grid-white {
+      background-size: 40px 40px;
+      background-image: linear-gradient(to right, rgba(0, 0, 0, 0.05) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(0, 0, 0, 0.05) 1px, transparent 1px);
+    }
+
+    .dark .bg-grid-white {
+      background-image: linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+    }
+  </style>
+  <script type="importmap">
+{
+  "imports": {
+    "recharts": "https://esm.sh/recharts@^3.7.0",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4",
+    "lucide-react": "https://esm.sh/lucide-react@^0.563.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "react-router-dom": "https://esm.sh/react-router-dom@^6.28.0?deps=react@^19.2.4,react-dom@^19.2.4"
+  }
+}
+</script>
+  <link rel="stylesheet" href="/index.css">
+</head>
+
+<body>
+  <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+
+</html>
